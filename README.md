@@ -1,5 +1,7 @@
 # omaliga-browser-qa
 
+Publicado y mantenido por [omaligam](https://github.com/omaligam).
+
 Skill para Claude Code.
 
 ## Instalación
